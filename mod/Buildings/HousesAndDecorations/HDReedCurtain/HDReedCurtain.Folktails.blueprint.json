@@ -1,0 +1,208 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Plank",
+        "Amount": 3
+      }
+    ],
+    "ScienceCost": 0,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": false,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "HDReedCurtain.Folktails",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 1,
+      "Y": 1,
+      "Z": 1
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "Any",
+        "Occupations": "Floor",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": false,
+      "Coordinates": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "BlockObjectNavMeshSettingsSpec": {
+    "NoAutoWalls": true,
+    "GenerateFloorsOnStackable": false,
+    "EdgeGroups": [],
+    "UnblockedCoordinates": [],
+    "BlockedEdges": []
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "Decoration",
+    "ToolOrder": 322,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.HDReedCurtain.DisplayName",
+    "DescriptionLocKey": "HousesAndDecorations.Shutters.Description",
+    "FlavorDescriptionLocKey": "Building.HDReedCurtain.FlavorDescription",
+    "Icon": "Buildings/HousesAndDecorations/HDReedCurtain/HDReedCurtainFolktailsIcon"
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.0
+    ]
+  },
+  "HouseDecorDesignSpec": {
+    "Group": "Shutters"
+  },
+  "HouseDecorWallItemSpec": {
+    "WallLevels": 1
+  },
+  "Children": {
+    "#Finished": {
+      "TimbermeshSpec": {
+        "Model": "Buildings/HousesAndDecorations/HDReedCurtain/HDReedCurtain.Folktails.Model"
+      },
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 0.218,
+              "Y": 0.591,
+              "Z": 0.958
+            },
+            "Size": {
+              "X": 0.297,
+              "Y": 0.691,
+              "Z": 0.085
+            }
+          },
+          {
+            "Center": {
+              "X": 0.782,
+              "Y": 0.584,
+              "Z": 0.958
+            },
+            "Size": {
+              "X": 0.297,
+              "Y": 0.704,
+              "Z": 0.085
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousesAndDecorations/HDReedCurtain/HDReedCurtain.Folktails.ConstructionBase.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 0.218,
+                  "Y": 0.591,
+                  "Z": 0.958
+                },
+                "Size": {
+                  "X": 0.297,
+                  "Y": 0.691,
+                  "Z": 0.085
+                }
+              },
+              {
+                "Center": {
+                  "X": 0.782,
+                  "Y": 0.584,
+                  "Z": 0.958
+                },
+                "Size": {
+                  "X": 0.297,
+                  "Y": 0.704,
+                  "Z": 0.085
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousesAndDecorations/HDReedCurtain/HDReedCurtain.Folktails.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 0.218,
+                  "Y": 0.591,
+                  "Z": 0.958
+                },
+                "Size": {
+                  "X": 0.297,
+                  "Y": 0.691,
+                  "Z": 0.085
+                }
+              },
+              {
+                "Center": {
+                  "X": 0.782,
+                  "Y": 0.584,
+                  "Z": 0.958
+                },
+                "Size": {
+                  "X": 0.297,
+                  "Y": 0.704,
+                  "Z": 0.085
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

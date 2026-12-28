@@ -1,0 +1,27 @@
+{
+  "Name": "Houses and Decorations",
+  "Version": "0.2.8.1",
+  "Id": "LocalAI.HousesAndDecorations",
+  "MinimumGameVersion": "1.1.2.9",
+  "Description": "Four new houses and 48 decorations for walls, windows and doors for each faction. Ten buttons: pick a design while placing, or change it later.",
+  "RequiredMods": [
+    {
+      "Id": "Harmony",
+      "MinimumVersion": "2.4.1"
+    }
+  ],
+  "OptionalMods": [
+    {
+      "Id": "eMka.ModSettings",
+      "MinimumVersion": "1.1.1"
+    },
+    {
+      "Id": "LocalAI.TimberbornBetterToolbar",
+      "MinimumVersion": "0.6.8.0"
+    },
+    {
+      "Id": "LocalAI.PackageAnimation",
+      "MinimumVersion": "0.1.0.0"
+    }
+  ]
+}

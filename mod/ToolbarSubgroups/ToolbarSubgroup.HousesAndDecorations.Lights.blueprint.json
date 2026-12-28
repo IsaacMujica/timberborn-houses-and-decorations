@@ -1,0 +1,16 @@
+{
+  "ToolbarSubgroupSpec": {
+    "Id": "lights",
+    "ToolGroupId": "BlockObjectToolGroupSpec.Decoration",
+    "TitleLocKey": "BetterToolbar.Type.lights",
+    "Order": 301,
+    "Buildings": [
+      "HDAcornLamps.Folktails",
+      "HDBracketLanterns.Folktails",
+      "HDBracketLanterns.IronTeeth",
+      "HDCagedLamps.IronTeeth",
+      "HDPostLanterns.Folktails",
+      "HDPostLanterns.IronTeeth"
+    ]
+  }
+}

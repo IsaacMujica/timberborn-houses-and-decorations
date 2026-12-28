@@ -1,0 +1,27 @@
+{
+  "PackageAnimationBuildingsSpec": {
+    "Buildings": [
+      "HDWideLodge.Folktails",
+      "HDCornerLodge.Folktails",
+      "HDTallLodge.Folktails",
+      "HDLongLodge.Folktails",
+      "HDBunk.IronTeeth",
+      "HDSmallBarrack.IronTeeth",
+      "HDCornerRowhouse.IronTeeth",
+      "HDTallBarrack.IronTeeth"
+    ],
+    "Parts": [
+      {
+        "Node": "HousesAndDecorations.DoorLeaf",
+        "When": "Passing",
+        "Turn": {
+          "X": 0.0,
+          "Y": 92.0,
+          "Z": 0.0
+        }
+      }
+    ],
+    "OpenSound": "Environment.PackageAnimation.WoodOpen",
+    "CloseSound": "Environment.PackageAnimation.WoodClose"
+  }
+}

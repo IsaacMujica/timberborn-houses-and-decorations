@@ -1,0 +1,22 @@
+{
+  "ToolbarSubgroupSpec": {
+    "Id": "plants",
+    "ToolGroupId": "BlockObjectToolGroupSpec.Decoration",
+    "TitleLocKey": "BetterToolbar.Type.plants",
+    "Order": 300,
+    "Buildings": [
+      "HDCanolaBox.IronTeeth",
+      "HDDoubleBox.Folktails",
+      "HDDoubleBox.IronTeeth",
+      "HDDripPlanter.IronTeeth",
+      "HDDrumPlanter.IronTeeth",
+      "HDLogTrough.Folktails",
+      "HDMetalTrough.IronTeeth",
+      "HDPaleBox.Folktails",
+      "HDPotShelf.Folktails",
+      "HDPotShelf.IronTeeth",
+      "HDTrailingBox.Folktails",
+      "HDTulipBox.Folktails"
+    ]
+  }
+}

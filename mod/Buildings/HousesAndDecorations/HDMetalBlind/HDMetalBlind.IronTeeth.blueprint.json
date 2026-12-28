@@ -1,0 +1,212 @@
+{
+  "BuildingSpec": {
+    "SelectionSoundName": "Default",
+    "LoopingSoundName": "",
+    "BuildingCost": [
+      {
+        "Id": "Plank",
+        "Amount": 1
+      },
+      {
+        "Id": "MetalPart",
+        "Amount": 2
+      }
+    ],
+    "ScienceCost": 0,
+    "PlaceFinished": false,
+    "FinishableWithBeaversOnSite": false,
+    "DrawRangeBoundsOnIt": false
+  },
+  "BuildingModelSpec": {
+    "FinishedModelName": "#Finished",
+    "UnfinishedModelName": "#Unfinished",
+    "FinishedUncoveredModelName": "",
+    "UndergroundModelName": "",
+    "ConstructionModeModel": "Finished",
+    "UndergroundModelDepth": 0
+  },
+  "TemplateSpec": {
+    "TemplateName": "HDMetalBlind.IronTeeth",
+    "BackwardCompatibleTemplateNames": [],
+    "RequiredFeatureToggle": "",
+    "DisablingFeatureToggle": ""
+  },
+  "BlockObjectSpec": {
+    "Size": {
+      "X": 1,
+      "Y": 1,
+      "Z": 1
+    },
+    "Blocks": [
+      {
+        "MatterBelow": "Any",
+        "Occupations": "Floor",
+        "Stackable": "None",
+        "OccupyAllBelow": false,
+        "Underground": false
+      }
+    ],
+    "Entrance": {
+      "HasEntrance": false,
+      "Coordinates": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    "BaseZ": 0,
+    "Overridable": false,
+    "Flippable": true
+  },
+  "BlockObjectNavMeshSettingsSpec": {
+    "NoAutoWalls": true,
+    "GenerateFloorsOnStackable": false,
+    "EdgeGroups": [],
+    "UnblockedCoordinates": [],
+    "BlockedEdges": []
+  },
+  "PlaceableBlockObjectSpec": {
+    "ToolGroupId": "Decoration",
+    "ToolOrder": 321,
+    "ToolShape": "Square",
+    "Layout": "Single",
+    "CustomPivot": {
+      "HasCustomPivot": false,
+      "Coordinates": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "CanBeAttachedToTerrainSide": false,
+    "DevModeTool": false
+  },
+  "LabeledEntitySpec": {
+    "DisplayNameLocKey": "Building.HDMetalBlind.DisplayName",
+    "DescriptionLocKey": "HousesAndDecorations.Shutters.Description",
+    "FlavorDescriptionLocKey": "Building.HDMetalBlind.FlavorDescription",
+    "Icon": "Buildings/HousesAndDecorations/HDMetalBlind/HDMetalBlindIronTeethIcon"
+  },
+  "ConstructionSiteProgressVisualizerSpec": {
+    "ProgressThresholds": [
+      0.0
+    ]
+  },
+  "HouseDecorDesignSpec": {
+    "Group": "Shutters"
+  },
+  "HouseDecorWallItemSpec": {
+    "WallLevels": 1
+  },
+  "Children": {
+    "#Finished": {
+      "TimbermeshSpec": {
+        "Model": "Buildings/HousesAndDecorations/HDMetalBlind/HDMetalBlind.IronTeeth.Model"
+      },
+      "CollidersSpec": {
+        "BoxColliders": [
+          {
+            "Center": {
+              "X": 0.198,
+              "Y": 0.598,
+              "Z": 0.944
+            },
+            "Size": {
+              "X": 0.08,
+              "Y": 0.645,
+              "Z": 0.112
+            }
+          },
+          {
+            "Center": {
+              "X": 0.665,
+              "Y": 0.598,
+              "Z": 0.944
+            },
+            "Size": {
+              "X": 0.33,
+              "Y": 0.645,
+              "Z": 0.112
+            }
+          }
+        ],
+        "SphereColliders": [],
+        "CapsuleColliders": []
+      }
+    },
+    "#Unfinished": {
+      "Children": {
+        "ConstructionBase": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousesAndDecorations/HDMetalBlind/HDMetalBlind.IronTeeth.ConstructionBase.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 0.198,
+                  "Y": 0.598,
+                  "Z": 0.944
+                },
+                "Size": {
+                  "X": 0.08,
+                  "Y": 0.645,
+                  "Z": 0.112
+                }
+              },
+              {
+                "Center": {
+                  "X": 0.665,
+                  "Y": 0.598,
+                  "Z": 0.944
+                },
+                "Size": {
+                  "X": 0.33,
+                  "Y": 0.645,
+                  "Z": 0.112
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        },
+        "ConstructionStage0": {
+          "TimbermeshSpec": {
+            "Model": "Buildings/HousesAndDecorations/HDMetalBlind/HDMetalBlind.IronTeeth.ConstructionStage0.Model"
+          },
+          "CollidersSpec": {
+            "BoxColliders": [
+              {
+                "Center": {
+                  "X": 0.198,
+                  "Y": 0.598,
+                  "Z": 0.944
+                },
+                "Size": {
+                  "X": 0.08,
+                  "Y": 0.645,
+                  "Z": 0.112
+                }
+              },
+              {
+                "Center": {
+                  "X": 0.665,
+                  "Y": 0.598,
+                  "Z": 0.944
+                },
+                "Size": {
+                  "X": 0.33,
+                  "Y": 0.645,
+                  "Z": 0.112
+                }
+              }
+            ],
+            "SphereColliders": [],
+            "CapsuleColliders": []
+          }
+        }
+      }
+    }
+  }
+}

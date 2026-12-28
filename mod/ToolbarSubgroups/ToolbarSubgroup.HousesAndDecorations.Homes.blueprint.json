@@ -1,0 +1,18 @@
+{
+  "ToolbarSubgroupSpec": {
+    "Id": "homes",
+    "ToolGroupId": "BlockObjectToolGroupSpec.Housing",
+    "TitleLocKey": "BetterToolbar.Type.homes",
+    "Order": 304,
+    "Buildings": [
+      "HDBunk.IronTeeth",
+      "HDCornerLodge.Folktails",
+      "HDCornerRowhouse.IronTeeth",
+      "HDLongLodge.Folktails",
+      "HDSmallBarrack.IronTeeth",
+      "HDTallBarrack.IronTeeth",
+      "HDTallLodge.Folktails",
+      "HDWideLodge.Folktails"
+    ]
+  }
+}
