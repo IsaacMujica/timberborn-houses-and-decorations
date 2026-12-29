@@ -1,15 +1,17 @@
-# Houses and Decorations
+# More Houses & Decor
 
-Houses and Decorations is a Timberborn mod with 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style.
+Formerly Houses and Decorations. It is the same mod under a new name, so your towns and settings stay as they are.
 
-[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
+More Houses & Decor is a Timberborn mod with 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style.
+
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io page](https://mod.io/g/timberborn/m/houses-and-decorations) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
 
 ![Folktails houses with awnings, beams and flower boxes](pictures/01-folktails-houses.jpg)
 
 ## What it does for players
 
 - Hang beams, flower boxes, shutters, awnings, lanterns, baskets and signs on your walls, on every side and floor.
-- Pick a design from pictures while you place it. Change it later for free.
+- Give every design its own toolbar button, or use ten buttons and pick a design from pictures while you place it. Change it later for free.
 - Build four new houses that fit beside the game's own and on top of them.
 - Remove the mod whenever you want: the save still loads.
 
@@ -19,7 +21,7 @@ Houses and Decorations is a Timberborn mod with 48 decorations for walls, window
 
 - Timberborn 1.1.2.9 or newer
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=3284904751) 2.4.1 or newer
-- Optional: [Mod Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=3283831040) 1.1.1 or newer, for the one switch
+- Optional: [Mod Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=3283831040) 1.1.1 or newer, for the two switches
 - Optional: [Better Toolbar](https://github.com/IsaacMujica/timberborn-better-toolbar) 0.6.8 or newer, which sorts the buildings with its filters
 
 ## The houses
@@ -39,12 +41,19 @@ All have a flat roof you can build on. Sizes are width, depth and height.
 
 ## How it works
 
-This describes version 0.2.8.1.
+This describes version 0.2.9.0.
 
-### One button, several designs
-Each design is a building of its own, so saves, copying and removal work as the game does them. The toolbar shows one button per group, for the design you used last. Designs of a group cost the same, so changing one uses no goods.
+### Designs and buttons
+Each design is a building of its own, so saves, copying and removal work as the game does them. Designs of a group cost the same, so changing one uses no goods.
 
-![Picking a design while placing](pictures/09-toolbar-designs.jpg)
+The toolbar can show the designs in two ways:
+
+- **Grouped:** ten buttons, one per group, for the design you used last. You pick another from pictures while you place it. This is the default without Better Toolbar.
+- **Every design:** each of the 48 decorations has its own button, and no pictures show while you place it. This is the default with Better Toolbar, which has filters for them.
+
+You can switch in the settings. It counts from the next time you load a town.
+
+![Picking a design while placing, with grouped buttons](pictures/09-toolbar-designs.jpg)
 
 ![Changing a finished decoration](pictures/10-change-design.jpg)
 
@@ -61,7 +70,7 @@ The game deletes buildings that nothing holds up when a save loads. The mod tell
 The decorations go with it, one frame later, so a wall that is swapped in a single step keeps them.
 
 ### Toolbar
-The mod has a toolbar group of its own, with four houses and ten decoration buttons. With Better Toolbar, the houses stay in Housing and the decorations in Decoration. When the game's bar has more groups than fit on your screen, the mod puts them on more rows.
+The mod has a toolbar group of its own, with four houses and the decorations. With Better Toolbar, the houses stay in Housing and the decorations in Decoration. When the game's bar has more groups than fit on your screen, the mod puts them on more rows.
 
 ![Folktails, close up](pictures/07-folktails-close.jpg)
 
@@ -69,7 +78,12 @@ The mod has a toolbar group of its own, with four houses and ten decoration butt
 
 ## Settings
 
-With Mod Settings there is one switch: whether decorations go when their wall goes. It is on by default.
+With Mod Settings installed:
+
+| Setting | At first |
+|---|---|
+| Take decorations down when their wall is gone | On |
+| Group the decorations under ten toolbar buttons | Off with Better Toolbar, on without it |
 
 ## Removing the mod
 
@@ -79,6 +93,7 @@ Save once with the mod, then remove it. The save still loads. The Wide, Tall and
 
 - Decorations are only for looks. They don't change wellbeing.
 - 150 decorations made no measurable difference to the FPS. That was version 0.2.4.0 in one large city on one PC.
+- With a button for every design but without Better Toolbar, the second row of buttons can cover the cost box under the tooltip of the building you chose.
 - The house doors are separate parts that another mod can open. Without such a mod they stay shut, and Player.log shows one harmless warning about `PackageAnimationBuildingsSpec`.
 
 ## Build it yourself
@@ -103,7 +118,7 @@ Post in the Discussions tab of the [Workshop page](https://steamcommunity.com/sh
 
 ## About
 
-- Version described: 0.2.8.1. The version history is in the Workshop page's Change Notes.
+- Version described: 0.2.9.0. The version history is in the Workshop page's Change Notes.
 - Made with the help of AI: AI tools were used to write, test and document this mod.
 - Licence: [MIT](LICENSE). You may reuse and change this code if you keep the copyright notice. It covers this repository only, not the game or other mods.
 - This is a fan-made mod. It is not made or endorsed by Mechanistry.

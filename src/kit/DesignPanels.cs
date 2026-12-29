@@ -32,6 +32,7 @@ namespace BuildingKit
         {
             _loc = loc;
             _tooltips = tooltips;
+            Root.name = "DesignPictures";   // scripted tests look for it
             Root.Add(_title);
             Root.Add(_row);
         }
@@ -60,7 +61,8 @@ namespace BuildingKit
         }
     }
 
-    /// <summary>Beside the rotate and flip buttons while such a building is being placed.</summary>
+    /// <summary>Beside the rotate and flip buttons while such a building is being placed. Not shown when every design has its own
+    /// toolbar button.</summary>
     public sealed class DesignToolFragment : IToolFragment
     {
         private readonly DesignGrid _grid;
@@ -87,7 +89,7 @@ namespace BuildingKit
         {
             var template = (toolEntered.Tool as BlockObjectTool)?.Template;
             var spec = template?.GetSpec<IDesignSpec>();
-            if (spec == null) _grid.Hide();
+            if (spec == null || !_catalog.Grouped) _grid.Hide();
             else _grid.Show(spec.TitleLocKey, _catalog.In(spec.Group), template.GetSpec<TemplateSpec>().TemplateName, design => _tools.SwitchTool(design.Tool));
         }
 

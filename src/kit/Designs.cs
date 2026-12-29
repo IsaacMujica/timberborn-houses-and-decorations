@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using OwnToolbarGroup;
 using Timberborn.BlockObjectTools;
 using Timberborn.BlockSystem;
 using Timberborn.Buildings;
@@ -43,8 +44,24 @@ namespace BuildingKit
         }
     }
 
+    /// <summary>The player's switch: one toolbar button per group of designs, or a button for every design. The mod's settings page
+    /// sets it; until the player does, it follows Better Toolbar, which has room and filters for all of them. Needs ToolbarGroup.cs.</summary>
+    public static class DesignButtons
+    {
+        private static bool? _grouped;
+
+        public static bool GroupedByDefault => !ToolbarGroupModifier.HasBetterToolbar();
+
+        /// <summary>Read once per load, by DesignCatalog.</summary>
+        public static bool Grouped
+        {
+            get => _grouped ?? GroupedByDefault;
+            set => _grouped = value;
+        }
+    }
+
     /// <summary>Every design is a building of its own with its own tool, so saves, copying and safe removal work as the game
-    /// does them. This leaves a single button per group in the toolbar: that of the design used last.</summary>
+    /// does them. While designs are grouped, this leaves a single button per group in the toolbar: that of the design used last.</summary>
     public sealed class DesignCatalog : ILoadableSingleton, IPostLoadableSingleton
     {
         private readonly ToolButtonService _toolButtons;
@@ -60,10 +77,13 @@ namespace BuildingKit
 
         internal IEnumerable<string> Groups => _groups.Keys;
 
+        internal bool Grouped { get; private set; }
+
         public void Load() => _eventBus.Register(this);
 
         public void PostLoad()
         {
+            Grouped = DesignButtons.Grouped;
             foreach (var button in _toolButtons.ToolButtons)
             {
                 if (!(button.Tool is BlockObjectTool tool)) continue;
@@ -76,9 +96,14 @@ namespace BuildingKit
             foreach (var pair in _groups)
             {
                 pair.Value.Sort((a, b) => a.Tool.Template.ToolOrder.CompareTo(b.Tool.Template.ToolOrder));
+                if (!Grouped) continue;
                 _shown[pair.Key] = pair.Value[0];
                 foreach (var hidden in pair.Value.Skip(1)) hidden.Button.Root.RemoveFromHierarchy();
             }
+
+            // A scripted test reads this line.
+            Debug.Log($"{typeof(DesignCatalog).Assembly.GetName().Name}: {_groups.Values.Sum(designs => designs.Count)} designs in {_groups.Count} groups, "
+                + (Grouped ? "one toolbar button per group." : "one toolbar button per design."));
         }
 
         internal IReadOnlyList<Design> In(string group) => _groups.TryGetValue(group, out var designs) ? designs : (IReadOnlyList<Design>)Array.Empty<Design>();
