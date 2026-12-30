@@ -53,7 +53,8 @@
       "Buildings/HousesAndDecorations/HDBunk/HDBunk.IronTeeth.blueprint",
       "Buildings/HousesAndDecorations/HDSmallBarrack/HDSmallBarrack.IronTeeth.blueprint",
       "Buildings/HousesAndDecorations/HDCornerRowhouse/HDCornerRowhouse.IronTeeth.blueprint",
-      "Buildings/HousesAndDecorations/HDTallBarrack/HDTallBarrack.IronTeeth.blueprint"
+      "Buildings/HousesAndDecorations/HDTallBarrack/HDTallBarrack.IronTeeth.blueprint",
+      "Buildings/HousesAndDecorations/HDSteamRowhouse/HDSteamRowhouse.IronTeeth.blueprint"
     ]
   }
 }

@@ -53,7 +53,8 @@
       "Buildings/HousesAndDecorations/HDWideLodge/HDWideLodge.Folktails.blueprint",
       "Buildings/HousesAndDecorations/HDCornerLodge/HDCornerLodge.Folktails.blueprint",
       "Buildings/HousesAndDecorations/HDTallLodge/HDTallLodge.Folktails.blueprint",
-      "Buildings/HousesAndDecorations/HDLongLodge/HDLongLodge.Folktails.blueprint"
+      "Buildings/HousesAndDecorations/HDLongLodge/HDLongLodge.Folktails.blueprint",
+      "Buildings/HousesAndDecorations/HDHearthLodge/HDHearthLodge.Folktails.blueprint"
     ]
   }
 }

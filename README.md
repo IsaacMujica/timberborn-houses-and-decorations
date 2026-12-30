@@ -2,7 +2,7 @@
 
 Formerly Houses and Decorations. It is the same mod under a new name, so your towns and settings stay as they are.
 
-More Houses & Decor is a Timberborn mod with 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style.
+More Houses & Decor is a Timberborn mod with 48 decorations for walls, windows and doors, and five new homes, for each faction in its own style.
 
 [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io page](https://mod.io/g/timberborn/m/houses-and-decorations) · [All my Timberborn mods](https://github.com/IsaacMujica/timberborn-mods)
 
@@ -13,6 +13,7 @@ More Houses & Decor is a Timberborn mod with 48 decorations for walls, windows a
 - Hang beams, flower boxes, shutters, awnings, lanterns, baskets and signs on your walls, on every side and floor.
 - Give every design its own toolbar button, or use ten buttons and pick a design from pictures while you place it. Change it later for free.
 - Build four new houses that fit beside the game's own and on top of them.
+- Later, build a warm home for 16 beavers. Sleeping there fills a new need, Cosy Home, for +2 wellbeing.
 - Remove the mod whenever you want: the save still loads.
 
 ![Iron Teeth houses](pictures/02-iron-teeth-houses.jpg)
@@ -39,9 +40,22 @@ All have a flat roof you can build on. Sizes are width, depth and height.
 | Corner Rowhouse | Iron Teeth | 2x2x3 | 7 | 32 | 180 |
 | Tall Barrack | Iron Teeth | 3x2x3 | 14 | 63 | 400 |
 
+## The late homes
+
+| Home | Faction | Size | Beds | Cost | Science | Runs on |
+|---|---|---|---|---|---|---|
+| Hearth Lodge | Folktails | 3x3x3 | 16 | 60 logs, 40 treated planks, 10 metal blocks | 2,500 | 0.1 log an hour |
+| Steam Rowhouse | Iron Teeth | 2x2x5 | 16 | 40 logs, 40 planks, 20 metal blocks | 3,000 | 60 hp |
+
+Haulers bring the logs to the Hearth Lodge, and beavers have kits there. A cold home works like any other, it only doesn't fill Cosy Home.
+
+![The Hearth Lodge between two smaller lodges](pictures/11-hearth-lodge.jpg)
+
+![The Steam Rowhouse beside other Iron Teeth homes](pictures/12-steam-rowhouse.jpg)
+
 ## How it works
 
-This describes version 0.2.9.0.
+This describes version 0.3.0.1.
 
 ### Designs and buttons
 Each design is a building of its own, so saves, copying and removal work as the game does them. Designs of a group cost the same, so changing one uses no goods.
@@ -69,8 +83,17 @@ The game deletes buildings that nothing holds up when a save loads. The mod tell
 ### When the wall goes
 The decorations go with it, one frame later, so a wall that is swapped in a single step keeps them.
 
+### Warm homes
+Sleeping in a warm home fills Cosy Home by 0.3 an hour, and the need falls by 0.4 a day. It never goes below zero. The Steam Rowhouse warms by its share of the power: with half the power, beavers get about half as much. The window of the home says whether it is warm, and smoke or steam rises while it is.
+
+One component on these two homes looks once per tick if the stove burns or the boiler has power. It changes none of the game's methods. The game gives every building with a stove or a power input a pause button, so these homes have one too. A paused home sends its beavers away.
+
+![The Steam Rowhouse at night](pictures/13-steam-rowhouse-night.jpg)
+
+![The window of a warm Steam Rowhouse](pictures/14-cosy-home-window.jpg)
+
 ### Toolbar
-The mod has a toolbar group of its own, with four houses and the decorations. With Better Toolbar, the houses stay in Housing and the decorations in Decoration. When the game's bar has more groups than fit on your screen, the mod puts them on more rows.
+The mod has a toolbar group of its own, with five homes and the decorations. With Better Toolbar, the houses stay in Housing and the decorations in Decoration. When the game's bar has more groups than fit on your screen, the mod puts them on more rows.
 
 ![Folktails, close up](pictures/07-folktails-close.jpg)
 
@@ -87,7 +110,7 @@ With Mod Settings installed:
 
 ## Removing the mod
 
-Save once with the mod, then remove it. The save still loads. The Wide, Tall and Long Lodge and the Tall Barrack become houses of the game with fewer beds. The other four houses and the decorations disappear, and their beavers look for a new home. A house with something on its roof becomes platforms, so what it carries stays. Put the mod back before you save again and everything returns. How that works is in [removal/](removal).
+Save once with the mod, then remove it. The save still loads. The Wide, Tall and Long Lodge, the Hearth Lodge, the Tall Barrack and the Steam Rowhouse become houses of the game with fewer beds. The other four houses and the decorations disappear, and their beavers look for a new home. A house with something on its roof becomes platforms, so what it carries stays. Put the mod back before you save again and everything returns. How that works is in [removal/](removal).
 
 ## Known limits
 
@@ -118,7 +141,7 @@ Post in the Discussions tab of the [Workshop page](https://steamcommunity.com/sh
 
 ## About
 
-- Version described: 0.2.9.0. The version history is in the Workshop page's Change Notes.
+- Version described: 0.3.0.1. The version history is in the Workshop page's Change Notes.
 - Made with the help of AI: AI tools were used to write, test and document this mod.
 - Licence: [MIT](LICENSE). You may reuse and change this code if you keep the copyright notice. It covers this repository only, not the game or other mods.
 - This is a fan-made mod. It is not made or endorsed by Mechanistry.

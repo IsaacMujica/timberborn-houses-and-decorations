@@ -1,9 +1,9 @@
 {
   "Name": "More Houses & Decor",
-  "Version": "0.2.9.0",
+  "Version": "0.3.0.1",
   "Id": "LocalAI.HousesAndDecorations",
   "MinimumGameVersion": "1.1.2.9",
-  "Description": "Four new houses and 48 decorations for walls, windows and doors for each faction. One toolbar button for each design, or ten buttons with a design picker: your choice in Mod Settings.",
+  "Description": "Five new homes and 48 decorations for walls, windows and doors for each faction. One toolbar button for each design, or ten buttons with a design picker: your choice in Mod Settings.",
   "RequiredMods": [
     {
       "Id": "Harmony",

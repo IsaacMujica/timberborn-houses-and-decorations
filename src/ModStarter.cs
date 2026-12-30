@@ -7,6 +7,7 @@ using HarmonyLib;
 using Timberborn.BlockSystem;
 using Timberborn.EntityPanelSystem;
 using Timberborn.ModManagerScene;
+using Timberborn.Particles;
 using Timberborn.TemplateInstantiation;
 using Timberborn.ToolPanelSystem;
 
@@ -37,6 +38,8 @@ namespace HousesAndDecorations
             Bind<DesignChanger>().AsSingleton();
             Bind<DesignToolFragment>().AsSingleton();
             Bind<DesignFragment>().AsSingleton();
+            Bind<HouseDecorCosyHome>().AsTransient();
+            Bind<CosyHomeFragment>().AsSingleton();
             MultiBind<IBlockObjectValidator>().To<WallBehindValidator>().AsSingleton();
             MultiBind<TemplateModule>().ToProvider<Templates>().AsSingleton();
             MultiBind<ToolPanelModule>().ToProvider<ToolPanels>().AsSingleton();
@@ -50,6 +53,8 @@ namespace HousesAndDecorations
             {
                 var builder = new TemplateModule.Builder();
                 builder.AddDecorator<HouseDecorWallItemSpec, BuilderReach>();
+                builder.AddDecorator<HouseDecorCosyHomeSpec, HouseDecorCosyHome>();
+                builder.AddDecorator<HouseDecorCosyHome, ParticlesCache>();
                 return builder.Build();
             }
         }
@@ -71,13 +76,19 @@ namespace HousesAndDecorations
         private sealed class EntityPanels : IProvider<EntityPanelModule>
         {
             private readonly DesignFragment _designs;
+            private readonly CosyHomeFragment _cosyHome;
 
-            public EntityPanels(DesignFragment designs) => _designs = designs;
+            public EntityPanels(DesignFragment designs, CosyHomeFragment cosyHome)
+            {
+                _designs = designs;
+                _cosyHome = cosyHome;
+            }
 
             public EntityPanelModule Get()
             {
                 var builder = new EntityPanelModule.Builder();
                 builder.AddMiddleFragment(_designs);
+                builder.AddMiddleFragment(_cosyHome);
                 return builder.Build();
             }
         }
